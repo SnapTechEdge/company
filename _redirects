@@ -6,11 +6,12 @@
 # 過去 snaptechedge.com で配信していた privacy / tokushoho を
 # snapenglishapp.com に集約。Cloudflare Pages の SPA fallback で
 # 削除後もトップページ HTML を 200 で返してしまうため、明示 301。
-/privacy.html https://snapenglishapp.com/privacy.html 301
-/tokushoho.html https://snapenglishapp.com/tokushoho.html 301
+/privacy.html https://snapenglishapp.com/privacy 301
+/tokushoho.html https://snapenglishapp.com/tokushoho 301
 
 # --- /index.html を / に統一 (Google の重複判定対策) ---
 /index.html / 301
+/en/index.html /en/ 301
 
 # --- pages.dev URL について ---
 # ここに書いていたホスト指定の 2 行は効いていなかった（pages.dev が 301 でなく 200 を
